@@ -1,0 +1,2 @@
+py -m pip install SQLAlchemy==2.0.58
+py gui.py

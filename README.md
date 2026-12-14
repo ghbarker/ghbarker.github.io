@@ -1,13 +1,33 @@
 # Grant Barker 
 ### Computer Science ePortfolio | Southern New Hampshire University
 
-## About Me
-I am a senior in the Computer Science program at Southern NewHampshire University. 
-My career goal is to become a data analyst.
-My interests include Python, databases, and using data to support
-decision-making.
+## Professional Self-Assessment
+
+The first coding project I ever wrote at Southern New Hampshire University was a Python game about taking my dog for a walk. His name is Mishka and is a very important part of my life, so I thought it was fitting for my final project to both, show how I have grown my skills and incorporate Mishka into a very important part of my life. Originally, you would type a direction in a text box and go through rooms and collect items. If you stumbled upon the backyard prior to collecting all of the items, you would lose. If you collected all of the items prior to reaching him, you could take him for a walk. 
+
+In my review I found many different ways to enhance the game. I made the game have differing maps, with differing item locations, while keeping the items reachable prior to reaching the backyard. I also thought it would be helpful to incorporate a database to save game states, load them and view some stats about past games. Throughout this process I have found myself thinking of the end user more. This was in terms of who the game is built for, how they would play it, what possible gaps were and how I could test the game to ensure it played how I had intended.
+
+My goal is to become a data analyst. I am in the training field at my current job and deal with money, training allocations and realize the need for more data analysis within my field. I currently have begun a project utilizing Power BI as well as Vantage to allow leaders to make decisions based on real, live data. All of the people in my organization use this data for different things, but utilizing a single source document allows them to make decisions utilizing the same, accurate data.
+
+Throughout the Power Bi and Vantage project, I have found that I am not an expert in all fields of my employer. I have worked with several different people that are in different fields than me and have collaborated with them throughout the creation process, as well as refinement. A logistician, I have found, looks for money in different ways than a Human Resource worker. I have had to tailor what information I have displayed and found the best way to do so is to put myself into their shoes. I asked myself questions like, "What do they need this information for?", "Who is going to view this data?", "What would I want to emphasize?" This helped me create a product that is best used and accepted by the majority.
+
+Throughout my time in college, I have learned it is very important to view things from the user's point of view. In CS465, I tested a travel website by editing, updating and deleting trips. It was very important that all of the details were correct because if someone booked a package, they should receive what they purchased. As a data analyst, this is also important because hundreds of people currently rely on my reports for data and decision making. If the results are incorrect, I am contributing to, potentially, hundreds of errors and decisions being made on false data. 
+
+In the Mishka Dog Walking game, I used a breadth-first search to ensure that players could reach all six items prior to entering the backyard. I also protected the save data and utilized SQLite to store the game state, ensuring any errors would not corrupt the current game, and previous saves.
+
+This portfolio contains the original game, my code review, the enhanced version and the milestones throughout. This project has shown my growth throughout my coursework.
+
+## Portfolio Contents
+
+[Code Review Video](https://youtu.be/1Q099E_MHmw) · [Original Game](https://github.com/ghbarker/ghbarker.github.io/blob/main/Original%20Mishka%20Walk%20Game.py) · [Enhanced Game Files](https://github.com/ghbarker/ghbarker.github.io/tree/main)
+
+- [Software Design and Engineering](#software-design-and-engineering) ([Word](Milestone%20Two%20Barker.docx))
+- [Algorithms and Data Structures](#algorithms-and-data-structures) ([Word](Milestone%20Three%20Barker.docx))
+- [Databases](#databases) ([Word](Milestone%20Four%20Barker.docx))
+
 
 ## Final Project: The Mishka Dog-Walking Game
+
 I plan to add a graphical interface to the game. As well as a randomizer to the map so that users could play it multiple times with differences. Finally, I plan to add a SQLite database so that users can save their game and look at their game history.
 
 ## Software Design and Engineering

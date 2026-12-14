@@ -19,7 +19,7 @@ This portfolio contains the original game, my code review, the enhanced version 
 
 ## Portfolio Contents
 
-[Code Review Video](https://youtu.be/1Q099E_MHmw) · [Original Game](https://github.com/ghbarker/ghbarker.github.io/blob/main/Original%20Mishka%20Walk%20Game.py) · [Enhanced Game Files](https://github.com/ghbarker/ghbarker.github.io/tree/main/Enhanced%20Game)
+[Code Review Video](https://youtu.be/NsocbW8NC5s)· [Original Game](https://github.com/ghbarker/ghbarker.github.io/blob/main/Original%20Mishka%20Walk%20Game.py) · [Enhanced Game Files](https://github.com/ghbarker/ghbarker.github.io/tree/main/Enhanced%20Game)
 
 - [Software Design and Engineering](#software-design-and-engineering) ([Word](Narratives/Milestone%20Two%20Barker.docx))
 - [Algorithms and Data Structures](#algorithms-and-data-structures) ([Word](Narratives/Milestone%20Three%20Barker.docx))
